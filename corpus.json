@@ -1,0 +1,17 @@
+{
+ "corpus": "lk/central/acts",
+ "path": "sri-lanka/central/acts",
+ "acts": 5,
+ "future_branch": "future",
+ "publisher": "Central Provincial Council",
+ "name": "Central Province",
+ "code": "LK-2",
+ "language": "en",
+ "coverage": "5 acts, 5 dated versions from 2014-04-01 to 2018-10-08; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2014-04-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Central Provincial Council.",
+ "in_force_trailer": "In-force"
+}
