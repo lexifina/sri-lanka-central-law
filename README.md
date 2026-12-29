@@ -7,7 +7,7 @@ English texts published by the Central Provincial Council in the Gazette Extraor
 | Record | What it contains | Date basis |
 | --- | --- | --- |
 | Existing statute folders | Four statutes as published, oldest version available | Gazette publication dates retained from the earlier record; assent-based commencement remains to be checked |
-| `mineral-tax-order-2014/000-text.md` | The full English mineral tax order under section 9(1), including its signature and office date | 2014-04-01, explicitly stated in the order |
+| `order/2014/mineral-tax/000-text.md` | The full English mineral tax order under section 9(1), including its signature and office date | 2014-04-01, explicitly stated in the order |
 
 The Council's catalogue entry numbered 1996-03 links to this order, not to the full Finance (Supplementary Provisions) Statute No. 03 of 1996. The enabling statute remains outside this collection. The order's wording “five per centum (0.5%)” is preserved as published; this record does not resolve that inconsistency.
 
@@ -17,7 +17,7 @@ The Council's catalogue entry numbered 1996-03 links to this order, not to the f
 
 ## Reading the history
 
-Each folder represents a legislative instrument. The mineral tax order is a single file because its body is one operative paragraph. `git log -- mineral-tax-order-2014` shows its recorded version, and `git blame mineral-tax-order-2014/000-text.md` identifies its publisher credit. There is one version, labelled oldest version available; this is not a consolidated history.
+Each folder represents a legislative instrument. The mineral tax order is a single file because its body is one operative paragraph. `git log -- mineral-tax-order-2014` shows its recorded version, and `git blame order/2014/mineral-tax/000-text.md` identifies its publisher credit. There is one version, labelled oldest version available; this is not a consolidated history.
 
 ## Verification and credits
 
